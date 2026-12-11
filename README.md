@@ -16,9 +16,11 @@ Here are some ideas to get you started:
 -->
 
 ## 🧑‍💼 Work Experience
-
+Jun 2025 - Jul 2026 **Senior Sports Data Scientist**
+Jan 2025 - May 2025 **Sports Data Scientist**
+Aug 2022 - Dec 2024 **Sports Data Analyst & Sports Data Scientist**
 ## 🎓 Education
 2018-2022 **University of the Philippines Los Baños**, *BS Statistics*<br>
 2016-2018 **First Asia Institute of Technology and Humanities**, *Senior High School*<br>
 2012-2016 **Lipa City Science High School**, *Junior High School*
-## 🌱 Skills Advancement & Trainings
+
